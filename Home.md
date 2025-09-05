@@ -1,0 +1,1 @@
+Welcome to SnowyDevo's `nvim` wiki!
